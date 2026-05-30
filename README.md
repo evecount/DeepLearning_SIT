@@ -68,6 +68,12 @@ To run these notebooks on standard CPU hardware without drive storage exhaustion
 
 ---
 
+## 📬 Contact & Questions
+If you have any questions, insights, or want to collaborate on deep learning or quantitative finance topics, feel free to reach out:
+* **Email**: [2504137@sit.singaporetech.edu.sg](mailto:2504137@sit.singaporetech.edu.sg)
+
+---
+
 ## 🏆 Credits & Collaboration
 * **Lead Researcher & Developer**: **Gwendalynn Lim Wan Ting** (SIT Student, Honours Applied Computing)
 * **AI Collaborative Partner**: **Antigravity** (Google DeepMind Team)
